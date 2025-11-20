@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Slate 50 */
+        --background: 210 40% 98%;
+        /* Slate 900 */
+        --foreground: 222 47% 11%;
+
+        /* White */
+        --card: 0 0% 100%;
+        --card-foreground: 222 47% 11%;
+
+        /* White */
+        --popover: 0 0% 100%;
+        --popover-foreground: 222 47% 11%;
+
+        /* Violet 600 */
+        --primary: 262 83% 58%;
+        --primary-foreground: 210 40% 98%;
+
+        /* Slate 100 */
+        --secondary: 210 40% 96.1%;
+        --secondary-foreground: 222 47% 11%;
+
+        /* Slate 100 */
+        --muted: 210 40% 96.1%;
+        /* Slate 500 */
+        --muted-foreground: 215 16% 47%;
+
+        /* Violet 100 */
+        --accent: 264 100% 96%;
+        /* Violet 900 */
+        --accent-foreground: 262 80% 20%;
+
+        /* Red 500 */
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 210 40% 98%;
+
+        /* Slate 200 */
+        --border: 214 32% 91%;
+        --input: 214 32% 91%;
+
+        /* Violet 600 */
+        --ring: 262 83% 58%;
+    }
+
+    .dark {
+        /* Slate 950 */
+        --background: 222 47% 5%;
+        /* Slate 50 */
+        --foreground: 210 40% 98%;
+
+        /* Slate 900 */
+        --card: 222 47% 11%;
+        --card-foreground: 210 40% 98%;
+
+        /* Slate 900 */
+        --popover: 222 47% 11%;
+        --popover-foreground: 210 40% 98%;
+
+        /* Violet 500 */
+        --primary: 263 70% 65%;
+        --primary-foreground: 210 40% 98%;
+
+        /* Slate 800 */
+        --secondary: 215 28% 17%;
+        --secondary-foreground: 210 40% 98%;
+
+        /* Slate 800 */
+        --muted: 215 28% 17%;
+        /* Slate 400 */
+        --muted-foreground: 215 20% 65%;
+
+        /* Violet 900 */
+        --accent: 262 80% 20%;
+        /* Violet 100 */
+        --accent-foreground: 264 100% 96%;
+
+        /* Red 900 */
+        --destructive: 0 63% 31%;
+        --destructive-foreground: 210 40% 98%;
+
+        /* Slate 800 */
+        --border: 215 28% 17%;
+        --input: 215 28% 17%;
+
+        /* Violet 500 */
+        --ring: 263 70% 65%;
+    }
+}
